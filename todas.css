@@ -174,3 +174,94 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
 }
 
 
+
+/* ============================================================
+   PIEL "ESTILO DE REPORTAJE" (3-dic-2026) — se agrega al FINAL de cada hoja.
+   La estructura del sitio no cambia: solo color, letra y acabados, para armonizar con los reportajes, las portadas de
+   sección y la portada de Facebook. Mundo blanco azulado con retícula tenue, marino para la letra, azul para el acento,
+   rojo solo para el punto/etiqueta, amarillo como marcatextos, Montserrat en sus pesos y Anton en los titulares grandes.
+   El logo es el limpio (vector) en su recuadro azul degradado.
+   ============================================================ */
+@font-face{font-family:"Montserrat"; font-weight:100 900; font-style:normal; src:url("fuentes/Montserrat.ttf")}
+@font-face{font-family:"Montserrat"; font-weight:100 900; font-style:italic; src:url("fuentes/Montserrat-Italic.ttf")}
+@font-face{font-family:"Anton"; font-weight:400; src:url("fuentes/Anton-Regular.ttf")}
+:root{
+  --paper:#F4F6FB; --paper-gray:#FFFFFF;
+  --ink:#001850; --ink-2:#3A4766; --ink-3:#7A86A3;
+  --rule:#CDD4E4; --rule-soft:#DDE2EE;
+  --laton:#0018FF;                      /* el acento ya es el azul de la marca */
+  --noche:#001850; --noche-ink:#FFFFFF; /* las bandas oscuras pasan a marino */
+  --amarillo:#FCCE02; --rojo:#E41434;
+  --display:"Montserrat",system-ui,sans-serif;
+  --body:"Montserrat",system-ui,sans-serif;
+  --ui:"Montserrat",system-ui,sans-serif;
+  --titular:"Anton","Montserrat",sans-serif;
+}
+body{background-color:var(--paper);
+  background-image:radial-gradient(#EAEDF4 1.2px, transparent 1.5px); background-size:24px 24px}
+body{font-size:17.5px; line-height:1.7}
+
+/* ---------- logo: el limpio en su recuadro azul (en lugar del texto) ---------- */
+.logo{display:block; width:90px; height:58px; margin-inline:auto; border-radius:11px; font-size:0; color:transparent;
+  background:url("logo-45-limpio.png") center/80% auto no-repeat, linear-gradient(165deg,#5C7BFF 0%,#0018FF 58%,#0010B4 100%);
+  box-shadow:0 8px 22px rgba(0,24,255,.28)}
+.logo *{display:none}
+.hilo{display:none}
+
+/* ---------- titulares grandes en Anton, derechos ---------- */
+.slide h1, .cabeza h1, .lead h1{font-family:var(--titular); font-weight:400; letter-spacing:0; line-height:1.02;
+  text-transform:uppercase}
+.slide h1{font-size:clamp(40px,5.4vw,74px)}
+
+/* ---------- etiquetas: rojo con letra blanca (como la etiqueta de las portadas) ---------- */
+.label{letter-spacing:.12em; font-weight:700}
+.eyebrow .tick{background:var(--rojo); width:12px; height:12px; border-radius:6px}
+.eyebrow .nueva{background:var(--rojo); color:#fff; border-radius:10px; padding:4px 10px; font-weight:700}
+
+/* ---------- HERO de la portada: mosaico con tinte marino/azul, no latón ni negro ---------- */
+.tinte{background:linear-gradient(148deg, rgba(0,24,255,.50) 0%, rgba(0,24,80,.45) 55%, rgba(0,16,60,.60) 100%)}
+.luz{background:radial-gradient(ellipse 58% 76% at 76% 32%,
+    rgba(0,10,40,0) 0%, rgba(0,10,40,.16) 26%, rgba(0,10,40,.50) 52%, rgba(0,10,40,.82) 78%, rgba(0,10,40,.95) 100%)}
+.velo{background:
+    linear-gradient(100deg, rgba(0,24,80,.97) 0%, rgba(0,24,80,.93) 27%, rgba(0,24,80,.64) 45%, rgba(0,24,80,.14) 68%, rgba(0,24,80,0) 100%),
+    linear-gradient(to bottom, rgba(0,24,80,.84) 0%, transparent 24%, transparent 74%, var(--noche) 100%)}
+.slide .standfirst{font-style:normal; font-weight:400; color:rgba(255,255,255,.82)}
+.chev{color:var(--amarillo); font-weight:700}
+.tab[aria-selected="true"] .n{color:var(--amarillo)}
+.tab .barra{background:var(--amarillo)}
+.tab .t{font-weight:600}
+.masthead nav a{font-weight:600}
+
+/* ---------- categorías, listas y tarjetas ---------- */
+.cat .nom{font-weight:700; letter-spacing:-.01em}
+.cat:hover .ico{color:var(--laton)}
+
+/* ---------- columna: lectura ---------- */
+.prosa blockquote{border-left:4px solid var(--amarillo); background:#fff; padding:14px 22px; border-radius:0 12px 12px 0}
+.avance{background:var(--amarillo)}
+.fuentes{background:#fff}
+
+/* ---------- acerca: banda de contacto marino ---------- */
+.contacto{background:var(--noche)}
+
+/* ---------- (3-dic) todo párrafo justificado, con división en español ---------- */
+p, .lema{text-align:justify; text-justify:inter-word; hyphens:auto; -webkit-hyphens:auto}
+
+/* ---------- (3-dic) la barra de arriba se queda fija al desplazarse ---------- */
+.masthead{position:fixed; top:0; left:0; right:0; z-index:60;
+  background:rgba(244,246,251,.94); -webkit-backdrop-filter:saturate(1.4) blur(12px); backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid var(--rule)}
+body{padding-top:79px}
+@media (max-width:734px){
+  .masthead .wrap{grid-template-columns:auto 1fr; height:62px; padding-block:0; gap:12px; text-align:left}
+  .masthead .fecha{display:none}
+  .masthead .logo{width:64px; height:42px; margin:0; border-radius:9px}
+  .masthead nav{justify-content:flex-end; gap:16px}
+  body{padding-top:63px}
+}
+
+/* ---------- (3-dic) aviso de cookies con los colores nuevos (el bloque <style> de cada página traía el dorado) ---------- */
+html body #ck-consent{background:#001850; border-color:rgba(255,255,255,.18); font-family:"Montserrat",system-ui,sans-serif; color:#E6EAF5}
+html body #ck-consent a{color:#FCCE02}
+html body #ck-consent button{border-color:rgba(255,255,255,.45); color:#fff}
+html body #ck-consent button.ck-ok{background:#FCCE02; border-color:#FCCE02; color:#001850}

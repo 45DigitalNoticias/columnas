@@ -351,3 +351,32 @@ a { color: inherit; text-decoration: none; }
   -webkit-hyphens: auto;
   hyphens: auto;
 }
+
+/* ============================================================
+   PIEL "ESTILO DE REPORTAJE" (3-dic-2026) para las páginas viejas que usan esta hoja (privacidad, columna-ejemplo,
+   la-grieta-que-ya-se-siente). Traduce sus variables al mundo blanco azulado de la casa; la estructura no cambia.
+   ============================================================ */
+@font-face{font-family:"Montserrat"; font-weight:100 900; font-style:normal; src:url("fuentes/Montserrat.ttf")}
+@font-face{font-family:"Montserrat"; font-weight:100 900; font-style:italic; src:url("fuentes/Montserrat-Italic.ttf")}
+@font-face{font-family:"Anton"; font-weight:400; src:url("fuentes/Anton-Regular.ttf")}
+:root{
+  --navy-900:#F4F6FB; --navy-850:#FFFFFF; --navy-800:#EEF1F8; --navy-700:#DDE2EE; --navy-600:#CDD4E4;
+  --amber:#0018FF; --amber-bright:#3352FF; --amber-dim:#0014D1;
+  --ink:#001850; --ink-soft:#3A4766; --muted:#7A86A3;
+  --line:rgba(0,24,80,.14); --line-soft:rgba(0,24,80,.08);
+  --display:"Montserrat",system-ui,sans-serif;
+  --body:"Montserrat",system-ui,sans-serif;
+  --ui:"Montserrat",system-ui,sans-serif;
+}
+body{background-color:var(--navy-900); background-image:radial-gradient(#EAEDF4 1.2px, transparent 1.5px); background-size:24px 24px;
+  font-size:17.5px}
+p{text-align:justify; text-justify:inter-word; hyphens:auto; -webkit-hyphens:auto}
+h1, .article-head h1, .article-head .title, header h1{font-family:"Anton","Montserrat",sans-serif !important; font-weight:400 !important; letter-spacing:0 !important; text-transform:uppercase; line-height:1.04}
+.kicker{color:#E41434; font-weight:700}
+.site-header{background:rgba(244,246,251,.94); border-bottom:1px solid var(--rule-color, #CDD4E4)}
+.brand-logo{height:44px; width:auto; padding:6px 9px; border-radius:10px; content:url("logo-45-limpio.png");
+  background:linear-gradient(165deg,#5C7BFF 0%,#0018FF 58%,#0010B4 100%); box-shadow:0 6px 16px rgba(0,24,255,.25)}
+html body #ck-consent{background:#001850; border-color:rgba(255,255,255,.18); font-family:"Montserrat",system-ui,sans-serif; color:#E6EAF5}
+html body #ck-consent a{color:#FCCE02}
+html body #ck-consent button{border-color:rgba(255,255,255,.45); color:#fff}
+html body #ck-consent button.ck-ok{background:#FCCE02; border-color:#FCCE02; color:#001850}

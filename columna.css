@@ -286,3 +286,9 @@ html body #ck-consent{background:#001850; border-color:rgba(255,255,255,.18); fo
 html body #ck-consent a{color:#FCCE02}
 html body #ck-consent button{border-color:rgba(255,255,255,.45); color:#fff}
 html body #ck-consent button.ck-ok{background:#FCCE02; border-color:#FCCE02; color:#001850}
+
+/* ---------- (3-dic) figuras de las columnas: contorno amarillo tenue v3 (cada <img> traía un borde beige en línea) ---------- */
+.article-figure img, figure.evidencia img{border:1.5px solid rgba(252,206,2,.42) !important; border-radius:20px !important;
+  background:#FFFFFF; box-shadow:0 14px 36px rgba(0,24,80,.08)}
+.article-figure figcaption, figure.evidencia figcaption{color:#7A86A3 !important; font-family:"Montserrat",system-ui,sans-serif;
+  text-align:justify !important; text-align-last:center; hyphens:auto}

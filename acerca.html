@@ -55,6 +55,38 @@
 </script>
 <link rel="icon" href="https://45digitalnoticias.github.io/columnas/favicon-192.png">
 <!-- SEO-AUTO end -->
+<style id="diseno-casa">
+/* ===== Diseño de casa 24-dic-2026: se suma al final; las hojas reales no se tocan ===== */
+:root{--s1:#4F6AF0; --s2:#E8546C}
+body{background-image:none}
+.grano{display:none}
+/* la barra en marino, como en la portada */
+.masthead{background:rgba(0,24,80,.96); border-bottom:1px solid rgba(255,255,255,.12)}
+.masthead .fecha{color:rgba(255,255,255,.55)}
+.masthead nav a{color:rgba(255,255,255,.8)}
+.masthead nav a:hover, .masthead nav a[aria-current]{color:#fff; border-color:var(--amarillo)}
+/* la banda de entrada: marino con la franja azul a rojo, igual que la cubierta de la columna */
+.lead{position:relative; background:var(--noche); color:#fff; padding-block:clamp(44px,5.5vw,68px) clamp(46px,5vw,64px)}
+.lead::after{content:""; position:absolute; left:0; right:0; bottom:0; height:6px; background:linear-gradient(90deg,var(--s1),var(--s2))}
+.lead-kicker{margin-bottom:18px}
+.lead-kicker .tick{width:22px; height:3px; border-radius:2px; background:var(--amarillo)}
+.lead-kicker .label{color:var(--amarillo)}
+.lead h1{font-family:var(--titular); font-weight:400; text-transform:uppercase; letter-spacing:.005em; line-height:.98; color:#fff; text-wrap:balance}
+.lead .entrada{font-style:normal; font-weight:500; color:#C9D2EA; max-width:46ch}
+.hacia{background:#fff}
+.hacia h3{font-family:var(--titular); font-weight:400; text-transform:uppercase; font-size:30px; letter-spacing:.005em}
+
+.lead h1{font-size:clamp(40px,5.2vw,70px)}
+.bloque{padding-block:64px}
+.bloque h2, .autor .nombre{font-family:var(--titular); font-weight:400; text-transform:uppercase; letter-spacing:.005em; line-height:1;
+  font-size:clamp(32px,3.4vw,46px); color:var(--ink); text-wrap:balance}
+.autor .retrato img{border-radius:16px}
+.autor .retrato{border-radius:16px; overflow:hidden; border:1.5px solid rgba(252,206,2,.42)}
+.contacto{position:relative; padding-block:64px}
+.contacto::after{content:""; position:absolute; left:0; right:0; bottom:0; height:6px; background:linear-gradient(90deg,var(--s1),var(--s2))}
+.contacto h2{font-family:var(--titular); font-weight:400; text-transform:uppercase; letter-spacing:.005em; line-height:.98; font-size:clamp(40px,4.6vw,64px); color:#fff}
+.contacto p{color:#C9D2EA}
+</style>
 </head>
 <body>
 
@@ -261,5 +293,8 @@
 <!-- Cloudflare Web Analytics -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a4de56a9a4564d0ea0f4e0259af8bc7a"}'></script>
 <!-- End Cloudflare Web Analytics -->
+<!-- RED-45 start -->
+<nav aria-label="Red 45 Digital Noticias" style="max-width:1100px;margin:48px auto 22px;padding:18px 20px 4px;border-top:1px solid rgba(128,128,128,.28);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:13px;line-height:1.9;text-align:center;opacity:.85;"><div style="text-transform:uppercase;letter-spacing:2.5px;font-size:10.5px;opacity:.6;margin-bottom:7px;">Red 45 Digital Noticias</div><div><a href="https://45digitalnoticias.github.io/columnas/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(128,128,128,.45);">Columnas</a> &nbsp;·&nbsp; <a href="https://45digitalnoticias.github.io/Inseguridad-Mexico/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(128,128,128,.45);">Inseguridad México</a> &nbsp;·&nbsp; <a href="https://45digitalnoticias.github.io/cementerio-transparencia/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(128,128,128,.45);">Cementerio de la Transparencia</a></div></nav>
+<!-- RED-45 end -->
 </body>
 </html>

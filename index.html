@@ -53,6 +53,94 @@
 </script>
 <link rel="icon" href="https://45digitalnoticias.github.io/columnas/favicon-192.png">
 <!-- SEO-AUTO end -->
+<style id="diseno-casa">
+/* ===== Diseño de casa 24-dic-2026: solo se suma al final, la hoja real no se toca ===== */
+:root{--gap:64px; --gap-lg:72px; --s1:#4F6AF0; --s2:#E8546C; --contorno:rgba(252,206,2,.42); --res:rgba(252,206,2,.55)}
+body{background-image:none}
+.grano{display:none}
+
+/* 2. títulos de sección en Anton */
+.sec-head > .label:first-child, .cats-head > .label:first-child{
+  font:400 clamp(30px,3.2vw,42px)/1 var(--titular); letter-spacing:.005em; text-transform:uppercase; color:var(--ink); margin:0}
+.sec-head{align-items:baseline; padding-bottom:12px; margin-bottom:28px}
+.cats-head{margin-bottom:22px}
+
+/* 3. menos espacio muerto */
+.cats{padding-block:48px 40px}
+.recientes{padding-block:var(--gap)}
+.expedientes{padding-block:8px var(--gap)}
+.declaracion{padding-block:56px; text-align:left; background:#fff; border-block:1px solid var(--rule)}
+.declaracion .vantage{display:none}
+.declaracion .wrap{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:14px clamp(28px,5vw,72px); align-items:center}
+.declaracion h2{font:400 clamp(34px,3.8vw,54px)/1 var(--titular); text-transform:uppercase; color:var(--ink); margin:0; text-wrap:balance}
+.declaracion p{max-width:none; margin:0; font-size:18px}
+.declaracion .firma-decl{grid-column:2; margin-top:0}
+
+/* 4. recientes: carril más ancho para que el justificado no abra ríos */
+@media (min-width:735px){ .recientes .wrap{grid-template-columns:minmax(0,11fr) 1px minmax(0,9fr)} }
+.carril p, .principal p, .exp p, .inv p{hyphenate-limit-chars:6 3 2}
+
+/* 1. investigaciones */
+.inv{padding-block:var(--gap) 0}
+.inv-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); gap:clamp(32px,5vw,80px); align-items:center}
+.inv-meta{display:flex; gap:12px; align-items:center; margin:0 0 20px; text-align:left}
+.interno{font:700 11px var(--ui); letter-spacing:.08em; text-transform:uppercase; color:var(--ink); background:var(--amarillo); padding:3px 9px; border-radius:999px}
+.inv h3{font:400 clamp(38px,3.7vw,54px)/.98 var(--titular); text-transform:uppercase; color:var(--ink); margin:0 0 18px; text-wrap:balance}
+.inv h3 a:hover{text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:6px}
+.inv-ent{font:500 18px/1.55 var(--ui); color:var(--ink-2); margin:0 0 12px}
+.inv-ent mark{background:linear-gradient(transparent 55%,var(--res) 55%); color:inherit; padding:0 2px}
+.inv-como{font-size:15px; line-height:1.6; color:var(--ink-3); margin:0 0 22px}
+.inv-leer{display:inline-flex; gap:8px; align-items:center; font:700 14px var(--ui); color:#fff; background:var(--ink); padding:11px 20px; border-radius:999px; transition:background .3s}
+.inv-leer:hover{background:var(--s1)}
+
+/* la tarjeta, igual que en la columna */
+.carta{background:#fff; border:1.5px solid var(--contorno); border-radius:20px; padding:24px 26px 18px; margin:0; box-shadow:0 18px 40px -28px rgba(0,24,80,.28)}
+.carta .tit{font:800 clamp(16px,1.3vw,18px)/1.25 var(--ui); margin:0 0 16px; color:var(--ink); text-wrap:balance}
+.catalogo ol{list-style:none; margin:0; padding:0; font:600 14.5px var(--ui); color:var(--ink)}
+.catalogo li{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 3ch; gap:14px; align-items:center; padding:9px 10px; border-top:1px solid var(--rule-soft);
+  transition:opacity .6s var(--ease), filter .6s var(--ease)}
+.catalogo li:first-child{border-top:0}
+.catalogo li b{font:700 18px var(--ui); text-align:right; font-variant-numeric:tabular-nums}
+.catalogo .bar{height:12px; background:#EEF1F8; border-radius:999px; overflow:hidden}
+.catalogo .bar i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,#F5B3BE,var(--s2))}
+.catalogo li.pres{background:linear-gradient(transparent 12%,var(--res) 12%,var(--res) 88%,transparent 88%); border-radius:6px}
+.catalogo li.pres .bar i{background:linear-gradient(90deg,#AEBBF8,var(--s1))}
+.carta[data-modo=boletin] li.vec{opacity:.2; filter:grayscale(1)}
+.carta[data-modo=boletin] .solo-arch, .carta[data-modo=archivero] .solo-bol{display:none}
+.cuenta{display:flex; align-items:baseline; gap:12px; margin:14px 4px 0; font:500 14px var(--ui); color:var(--ink-2)}
+.cuenta > span{text-wrap:balance}
+.cuenta b{font:500 44px/1 var(--ui); color:var(--ink); font-variant-numeric:tabular-nums; letter-spacing:-.03em}
+.pie-fig{font:500 12px/1.5 var(--ui); color:var(--ink-3); margin:12px 0 0}
+.modo{display:inline-grid; grid-template-columns:1fr 1fr; background:#fff; border:1.5px solid var(--contorno); border-radius:999px; padding:3px; position:relative; margin:-4px 0 14px}
+.modo button{all:unset; cursor:pointer; font:700 12.5px/1.25 var(--ui); padding:7px 14px; border-radius:999px; position:relative; z-index:1; color:var(--ink-2); text-align:center; transition:color .3s; touch-action:manipulation}
+.modo button:hover{color:var(--ink)} .modo button[aria-pressed=true]{color:#fff}
+.modo button:focus-visible{outline:2px solid var(--s1); outline-offset:2px}
+.modo .corre{position:absolute; top:3px; bottom:3px; left:3px; width:calc(50% - 3px); border-radius:999px; background:var(--s1); transition:transform .5s var(--ease), background .5s}
+.carta[data-modo=archivero] .modo .corre{transform:translateX(100%); background:var(--s2)}
+
+/* 5. expedientes con su cifra */
+.exp-img.cifra{position:relative; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:10px; padding:22px 24px 26px;
+  background:var(--noche); border-radius:16px; overflow:hidden; transition:transform .5s var(--ease)}
+.exp-img.cifra::after{content:""; position:absolute; left:0; right:0; bottom:0; height:6px; background:linear-gradient(90deg,var(--s1),var(--s2))}
+.exp-img.cifra b{font:400 clamp(56px,6vw,84px)/.9 var(--titular); color:#fff; letter-spacing:.01em}
+.exp-img.cifra span{font:600 14px/1.4 var(--ui); color:#C9D2EA; max-width:26ch; text-wrap:balance}
+.exp:nth-child(1) .exp-img.cifra{background:var(--amarillo)}
+.exp:nth-child(1) .exp-img.cifra b, .exp:nth-child(1) .exp-img.cifra span{color:var(--ink)}
+.exp:nth-child(2) .exp-img.cifra{background:var(--rojo)}
+.exp:nth-child(2) .exp-img.cifra span{color:#fff}
+.exp:nth-child(1) .exp-img.cifra::after, .exp:nth-child(2) .exp-img.cifra::after{background:var(--ink)}
+.exp:hover .exp-img.cifra{transform:translateY(-3px)}
+
+@media (max-width:1068px){ .inv-grid, .declaracion .wrap{grid-template-columns:minmax(0,1fr)} .declaracion .firma-decl{grid-column:1} }
+@media (max-width:734px){
+  .modo{display:grid; width:100%; border-radius:16px} .modo .corre{border-radius:13px}
+  .modo button{padding:8px; border-radius:13px; text-wrap:balance}
+  .carta{padding:20px 16px 16px; border-radius:16px}
+  .catalogo li{grid-template-columns:minmax(0,1fr) 3ch; gap:4px 12px} .catalogo .bar{grid-column:1 / -1; grid-row:2}
+  .cuenta b{font-size:46px}
+}
+@media (prefers-reduced-motion:reduce){ .carta *{transition:none!important} }
+</style>
 </head>
 <body>
 
@@ -89,7 +177,7 @@
 <section class="cats">
   <div class="wrap">
     <div class="cats-head">
-      <span class="label">Por tema</span>
+      <h2 class="label">Por tema</h2>
       <span class="label label--soft">163 columnas publicadas</span>
     </div>
     <div class="cats-grid">
@@ -133,7 +221,7 @@
   <div class="wrap">
     <div class="principal">
       <div class="sec-head">
-        <span class="label">Recién publicadas</span>
+        <h2 class="label">Recién publicadas</h2>
         <a class="ver" href="todas.html">Ver todas</a>
       </div>
       <a href="tercera-funcion.html">
@@ -167,27 +255,20 @@
 <section class="expedientes">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label">Expedientes</span>
+      <h2 class="label">Expedientes</h2>
       <span class="label label--soft">Tableros interactivos</span>
       <a class="ver" href="expedientes.html">Ver todos</a>
     </div>
     <div class="exp-fila">
-      <a class="exp" href="https://45digitalnoticias.github.io/Expediente-Hantavirus/" target="_blank" rel="noopener">
-        <div class="exp-img"><img src="thumb-brotes.jpg" alt=""></div>
-        <span class="meta">Salud · Geopolítica</span>
-        <h3>Expediente Brotes 2026</h3>
-        <p>Hantavirus y ébola como corredor del Mundial 2026: el mapa, los actores y la doctrina del shock.</p>
-        <span class="abrir">Abrir el tablero <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9L9 3M4.2 3H9v4.8"/></svg></span>
-      </a>
       <a class="exp" href="https://45digitalnoticias.github.io/Inseguridad-Mexico/" target="_blank" rel="noopener">
-        <div class="exp-img"><img src="thumb-inseguridad.jpg" alt=""></div>
+        <div class="exp-img cifra"><b>2,475</b><span>municipios, delito por delito, de 2015 a 2026</span></div>
         <span class="meta">México · Seguridad</span>
         <h3>Inseguridad México</h3>
         <p>El país delito por delito: 55 delitos, 32 estados y 2,475 municipios, serie 2015-2026, con las cinco fuentes oficiales auditadas.</p>
         <span class="abrir">Abrir el tablero <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9L9 3M4.2 3H9v4.8"/></svg></span>
       </a>
       <a class="exp" href="https://45digitalnoticias.github.io/Inseguridad-Mexico/morelos/" target="_blank" rel="noopener">
-        <div class="exp-img"><img src="thumb-morelos.jpg" alt=""></div>
+        <div class="exp-img cifra"><b>36</b><span>municipios de Morelos con los 55 delitos del SESNSP</span></div>
         <span class="meta">Morelos · Seguridad</span>
         <h3>Morelos: seguridad municipal</h3>
         <p>Hub de datos de violencia y desapariciones por municipio: rankings, series y fichas de Cuautla, Cuernavaca, Ayala y más.</p>
@@ -297,5 +378,8 @@ const PORTADAS = ["aritmetica-del-poder-portada.webp", "agua-cobra-repara-portad
 <!-- Cloudflare Web Analytics -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a4de56a9a4564d0ea0f4e0259af8bc7a"}'></script>
 <!-- End Cloudflare Web Analytics -->
+<!-- RED-45 start -->
+<nav aria-label="Red 45 Digital Noticias" style="max-width:1100px;margin:48px auto 22px;padding:18px 20px 4px;border-top:1px solid rgba(128,128,128,.28);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:13px;line-height:1.9;text-align:center;opacity:.85;"><div style="text-transform:uppercase;letter-spacing:2.5px;font-size:10.5px;opacity:.6;margin-bottom:7px;">Red 45 Digital Noticias</div><div><a href="https://45digitalnoticias.github.io/columnas/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(128,128,128,.45);">Columnas</a> &nbsp;·&nbsp; <a href="https://45digitalnoticias.github.io/Inseguridad-Mexico/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(128,128,128,.45);">Inseguridad México</a> &nbsp;·&nbsp; <a href="https://45digitalnoticias.github.io/cementerio-transparencia/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(128,128,128,.45);">Cementerio de la Transparencia</a></div></nav>
+<!-- RED-45 end -->
 </body>
 </html>
